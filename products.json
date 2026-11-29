@@ -1,0 +1,109 @@
+{
+  "channel": {
+    "name": "아하모먼트",
+    "handle": "@AHHA_moment",
+    "url": "https://www.youtube.com/@AHHA_moment"
+  },
+  "updatedAt": "2026-11-29",
+  "note": "번호는 상품을 소개한 순서대로 붙는 고정 번호입니다. 새 상품은 마지막 번호 다음 번호로 추가하세요. (번호는 절대 바뀌지 않습니다)",
+  "products": [
+    {
+      "no": 1,
+      "name": "히트키퍼 프리미엄 문풍지 20m",
+      "category": "겨울 방한",
+      "pitch": "창문 틈새로 새던 찬바람, 붙이기만 하면 잠잠해져요.",
+      "price": 19900,
+      "listPrice": null,
+      "reviews": null,
+      "rating": null,
+      "shipping": "무료배송",
+      "url": "https://link.coupang.com/a/iZQIzsZRRc",
+      "video": null,
+      "addedAt": "2026-11-26"
+    },
+    {
+      "no": 2,
+      "name": "알로코리아 알밤 충전식 손난로 (WM503, 베이지)",
+      "category": "겨울 방한",
+      "pitch": "스위치 한 번에 3초, 손이 시린 출근길 필수템.",
+      "price": 22900,
+      "listPrice": 86330,
+      "reviews": 1442,
+      "rating": 4.5,
+      "shipping": "로켓배송 · 무료배송",
+      "url": "https://link.coupang.com/a/i1eAlfyRBA",
+      "video": "https://youtube.com/shorts/RhciHzTLDUU",
+      "addedAt": "2026-11-27"
+    },
+    {
+      "no": 3,
+      "name": "뽁순이 7중 단열 뽁뽁이 1 x 5m",
+      "category": "겨울 방한",
+      "pitch": "창문 결로·곰팡이 막는 단열, 물 없이 붙이면 끝.",
+      "price": 19800,
+      "listPrice": 39590,
+      "reviews": 4509,
+      "rating": 4.5,
+      "shipping": "로켓배송 · 무료배송",
+      "url": "https://link.coupang.com/a/i1euK9GJrg",
+      "video": "https://youtube.com/shorts/YREaOn4GcOU",
+      "addedAt": "2026-11-27"
+    },
+    {
+      "no": 4,
+      "name": "필립스 보풀제거기 GC-026 (블루)",
+      "category": "의류 관리",
+      "pitch": "니트 보풀 3초면 새 옷처럼.",
+      "price": 11900,
+      "listPrice": 25000,
+      "reviews": 42588,
+      "rating": 4.5,
+      "shipping": "로켓배송 · 새벽도착",
+      "url": "https://link.coupang.com/a/i2TyX6mNWK",
+      "video": "https://youtube.com/shorts/VYEgMZG3lQc",
+      "addedAt": "2026-11-28"
+    },
+    {
+      "no": 5,
+      "name": "코멧 이동식 틈새 선반 3단 (화이트, 50x13x80.5cm)",
+      "category": "수납 정리",
+      "pitch": "냉장고 옆 13cm, 그 틈이 3단 수납장이 돼요.",
+      "price": 12990,
+      "listPrice": 19800,
+      "reviews": 50991,
+      "rating": 4.5,
+      "shipping": "무료배송 · 무료반품",
+      "url": "https://link.coupang.com/a/i2Tz1WN8eW",
+      "video": "https://youtube.com/shorts/fyxVZ9b841U",
+      "addedAt": "2026-11-28"
+    },
+    {
+      "no": 6,
+      "name": "홈플래닛 초음파 가습기 4L (RD210, 화이트)",
+      "category": "계절 가전",
+      "pitch": "4L로 밤새 촉촉, 목 칼칼한 아침이 달라져요.",
+      "price": 21990,
+      "listPrice": 49500,
+      "reviews": 51700,
+      "rating": 4.5,
+      "shipping": "로켓배송 · 무료배송",
+      "url": "https://link.coupang.com/a/i4ykuDA9Lw",
+      "video": "https://youtube.com/shorts/AJEo6QB4b1Y",
+      "addedAt": "2026-11-29"
+    },
+    {
+      "no": 7,
+      "name": "소싱 제로 신발 건조기 (DSHJ-S-1904, 애쉬)",
+      "category": "계절 가전",
+      "pitch": "젖은 운동화, 다음 날 아침 뽀송하게.",
+      "price": 23220,
+      "listPrice": 35900,
+      "reviews": 3481,
+      "rating": 4.5,
+      "shipping": "로켓배송 · 무료배송",
+      "url": "https://link.coupang.com/a/i4ymiMji0W",
+      "video": "https://youtube.com/shorts/TzNXL-IDhyk",
+      "addedAt": "2026-11-29"
+    }
+  ]
+}
