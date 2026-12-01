@@ -4,7 +4,7 @@
     "handle": "@AHHA_moment",
     "url": "https://www.youtube.com/@AHHA_moment"
   },
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-01",
   "note": "번호는 상품을 소개한 순서대로 붙는 고정 번호입니다. 새 상품은 마지막 번호 다음 번호로 추가하세요. (번호는 절대 바뀌지 않습니다)",
   "products": [
     {
@@ -132,6 +132,34 @@
       "url": "https://link.coupang.com/a/i6dgrI0JPM",
       "video": "https://youtube.com/shorts/QzhdHRPbCo8",
       "addedAt": "2026-11-30"
+    },
+    {
+      "no": 10,
+      "name": "코멧 정수 필터 샤워기 + 리필 필터 12p 세트",
+      "category": "욕실 샤워",
+      "pitch": "물줄기는 세게, 녹물·이물질은 필터가 걸러요.",
+      "price": 11780,
+      "listPrice": 18000,
+      "reviews": 5707,
+      "rating": 5.0,
+      "shipping": "로켓배송 · 무료배송",
+      "url": "https://link.coupang.com/a/i7R9wfB2lg",
+      "video": "https://youtube.com/shorts/ox8LI0xB8aw",
+      "addedAt": "2026-12-01"
+    },
+    {
+      "no": 11,
+      "name": "코멧 이동접이식 빨래건조대 6단 특대형",
+      "category": "빨래 건조",
+      "pitch": "겨울 실내 빨래, 6단에 한 번에 널고 접어서 보관해요.",
+      "price": 24890,
+      "listPrice": 54900,
+      "reviews": 32141,
+      "rating": 4.5,
+      "shipping": "로켓배송 · 무료배송",
+      "url": "https://link.coupang.com/a/i7SaWK3qUu",
+      "video": "https://youtube.com/shorts/cTsJ3MDCYok",
+      "addedAt": "2026-12-01"
     }
   ]
 }
