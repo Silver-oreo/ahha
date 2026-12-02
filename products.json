@@ -4,7 +4,7 @@
     "handle": "@AHHA_moment",
     "url": "https://www.youtube.com/@AHHA_moment"
   },
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-02",
   "note": "번호는 상품을 소개한 순서대로 붙는 고정 번호입니다. 새 상품은 마지막 번호 다음 번호로 추가하세요. (번호는 절대 바뀌지 않습니다)",
   "products": [
     {
@@ -160,6 +160,34 @@
       "url": "https://link.coupang.com/a/i7SaWK3qUu",
       "video": "https://youtube.com/shorts/cTsJ3MDCYok",
       "addedAt": "2026-12-01"
+    },
+    {
+      "no": 12,
+      "name": "코시나 규조토 발매트 + 미끄럼 방지패드 (유니크대리석, 45x35cm)",
+      "category": "욕실·물기",
+      "pitch": "샤워하고 나온 발, 이제 발매트에 닿는 순간 물기가 사라져요.",
+      "price": 12120,
+      "listPrice": 15700,
+      "reviews": 13604,
+      "rating": 4.5,
+      "shipping": "로켓배송 · 무료배송 · 내일 도착",
+      "url": "https://link.coupang.com/a/i9w2WeJ1ky",
+      "video": "https://youtube.com/shorts/v_Z4zB9hCSM",
+      "addedAt": "2026-12-02"
+    },
+    {
+      "no": 13,
+      "name": "디에이메디칼 게르마늄 찜질기 DA-209 (갈색)",
+      "category": "겨울·온열",
+      "pitch": "허리와 배, 버튼 하나로 원하는 만큼 따뜻하게 데워요.",
+      "price": 28000,
+      "listPrice": 30000,
+      "reviews": 8815,
+      "rating": 4.5,
+      "shipping": "로켓배송 · 무료배송 · 내일 새벽 도착",
+      "url": "https://link.coupang.com/a/i9w4CGrkKO",
+      "video": null,
+      "addedAt": "2026-12-02"
     }
   ]
 }
