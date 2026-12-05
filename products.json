@@ -4,7 +4,7 @@
     "handle": "@AHHA_moment",
     "url": "https://www.youtube.com/@AHHA_moment"
   },
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-05",
   "note": "번호는 상품을 소개한 순서대로 붙는 고정 번호입니다. 새 상품은 마지막 번호 다음 번호로 추가하세요. (번호는 절대 바뀌지 않습니다)",
   "products": [
     {
@@ -244,6 +244,34 @@
       "url": "https://link.coupang.com/a/jcQKgf6mXY",
       "video": "https://youtube.com/shorts/7vNKMcNOcbo",
       "addedAt": "2026-12-04"
+    },
+    {
+      "no": 18,
+      "name": "코멧 키친 접이식 레인지 가림막 아이보리 + 파우치 세트",
+      "category": "주방용품",
+      "pitch": "가스렌지 둘레에 펼쳐 세우면 기름이 벽까지 안 튀어요. 닦기만 하면 끝.",
+      "price": 15890,
+      "listPrice": 29000,
+      "reviews": 3508,
+      "rating": 5.0,
+      "shipping": "로켓배송 · 내일 도착",
+      "url": "https://link.coupang.com/a/jewrnAGxIO",
+      "video": null,
+      "addedAt": "2026-12-05"
+    },
+    {
+      "no": 19,
+      "name": "디누스 밤하늘고래 양면 전기방석, 그레이, 1인용(44 x 44 cm)",
+      "category": "겨울용품",
+      "pitch": "켜 두면 앉는 순간 따뜻해요. 양면 무늬에 쇼파·의자 어디든.",
+      "price": 17950,
+      "listPrice": 26900,
+      "reviews": null,
+      "rating": null,
+      "shipping": "로켓배송 · 내일 도착",
+      "url": "https://link.coupang.com/a/jewKgJtlee",
+      "video": null,
+      "addedAt": "2026-12-05"
     }
   ]
 }
