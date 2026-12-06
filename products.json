@@ -4,7 +4,7 @@
     "handle": "@AHHA_moment",
     "url": "https://www.youtube.com/@AHHA_moment"
   },
-  "updatedAt": "2026-12-05",
+  "updatedAt": "2026-12-06",
   "note": "번호는 상품을 소개한 순서대로 붙는 고정 번호입니다. 새 상품은 마지막 번호 다음 번호로 추가하세요. (번호는 절대 바뀌지 않습니다)",
   "products": [
     {
@@ -272,6 +272,34 @@
       "url": "https://link.coupang.com/a/jewKgJtlee",
       "video": "https://youtube.com/shorts/NUARrGbJwVE",
       "addedAt": "2026-12-05"
+    },
+    {
+      "no": 20,
+      "name": "코멧 키친 접시 정리대, 8개, 실버",
+      "category": "주방용품",
+      "pitch": "겹쳐 쌓지 말고 세워서 넣으면 같은 자리에 두 배로 들어가요. 23 x 18.5 x 9.5cm.",
+      "price": 11870,
+      "listPrice": 48000,
+      "reviews": 10617,
+      "rating": 4.5,
+      "shipping": "로켓배송 · 무료배송",
+      "url": "https://link.coupang.com/a/jgaJtXvo5Y",
+      "video": "https://youtube.com/shorts/ff9UZUjOywk",
+      "addedAt": "2026-12-06"
+    },
+    {
+      "no": 21,
+      "name": "코멧 접착식 욕실선반, 1개",
+      "category": "욕실용품",
+      "pitch": "못 안 박고 붙이면 끝. 스테인리스라 녹 걱정 없고 물빠짐도 좋아요.",
+      "price": 14510,
+      "listPrice": 19500,
+      "reviews": 7542,
+      "rating": 5.0,
+      "shipping": "로켓배송 · 무료배송",
+      "url": "https://link.coupang.com/a/jgaK6azuWy",
+      "video": "https://youtube.com/shorts/vXF9GazZ5Ck",
+      "addedAt": "2026-12-06"
     }
   ]
 }
