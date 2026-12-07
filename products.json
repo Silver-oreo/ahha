@@ -4,7 +4,7 @@
     "handle": "@AHHA_moment",
     "url": "https://www.youtube.com/@AHHA_moment"
   },
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "note": "번호는 상품을 소개한 순서대로 붙는 고정 번호입니다. 새 상품은 마지막 번호 다음 번호로 추가하세요. (번호는 절대 바뀌지 않습니다)",
   "products": [
     {
@@ -300,6 +300,34 @@
       "url": "https://link.coupang.com/a/jgaK6azuWy",
       "video": "https://youtube.com/shorts/vXF9GazZ5Ck",
       "addedAt": "2026-12-06"
+    },
+    {
+      "no": 22,
+      "name": "코멧 홈 손잡이 냉장고 트레이 정리함 5p",
+      "category": "주방용품",
+      "pitch": "칸마다 하나씩 넣으면 같은 자리에 두 배로 들어가요. 손잡이에 투명 뚜껑까지, 31.5 x 15.5 x 16cm.",
+      "price": 11200,
+      "listPrice": 19500,
+      "reviews": 1752,
+      "rating": 4.5,
+      "shipping": "로켓배송 · 무료배송",
+      "url": "https://link.coupang.com/a/jhPKuR3DFs",
+      "video": "https://youtube.com/shorts/iNYqCkG0xKY",
+      "addedAt": "2026-12-07"
+    },
+    {
+      "no": 23,
+      "name": "카템 3중 차단 마그네틱 성에방지 커버, 전차종, 1세트",
+      "category": "자동차용품",
+      "pitch": "자석이라 덮기만 하면 끝. 사이드미러까지 덮여 3초 설치, 3중 원단에 방수까지.",
+      "price": 9500,
+      "listPrice": 14800,
+      "reviews": 4468,
+      "rating": 4.5,
+      "shipping": "무료배송 · 내일 도착",
+      "url": "https://link.coupang.com/a/jhPIS2PMt2",
+      "video": "https://youtube.com/shorts/dgkXPuMBDLc",
+      "addedAt": "2026-12-07"
     }
   ]
 }
