@@ -4,7 +4,7 @@
     "handle": "@AHHA_moment",
     "url": "https://www.youtube.com/@AHHA_moment"
   },
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-08",
   "note": "번호는 상품을 소개한 순서대로 붙는 고정 번호입니다. 새 상품은 마지막 번호 다음 번호로 추가하세요. (번호는 절대 바뀌지 않습니다)",
   "products": [
     {
@@ -328,6 +328,34 @@
       "url": "https://link.coupang.com/a/jhPIS2PMt2",
       "video": "https://youtube.com/shorts/dgkXPuMBDLc",
       "addedAt": "2026-12-07"
+    },
+    {
+      "no": 24,
+      "name": "인룸 플레인 소프트 러그 (아이보리, 100 x 200cm)",
+      "category": "거실·러그",
+      "pitch": "겨울 거실 바닥이 차가울 때. 폭신하고 도톰한 100 x 200cm, 미끄럼 방지 처리에 세탁기 세탁까지.",
+      "price": 20430,
+      "listPrice": 33000,
+      "reviews": 31371,
+      "rating": 4.5,
+      "shipping": "로켓배송 · 무료배송 내일 도착",
+      "url": "https://link.coupang.com/a/jjuQd0Cy6u",
+      "video": "https://youtube.com/shorts/6b3WuwVfCj0",
+      "addedAt": "2026-12-08"
+    },
+    {
+      "no": 25,
+      "name": "코멧 사선컷팅 테이프 클리너 핸들 + 거치대 + 리필 10개 (16cm x 12m)",
+      "category": "청소·먼지제거",
+      "pitch": "겨울 옷과 소파에 붙은 털·먼지. 사선 컷팅이라 한 장씩 뜯기 편하고, 리필 10개에 거치대까지.",
+      "price": 12670,
+      "listPrice": 15900,
+      "reviews": 35861,
+      "rating": 4.5,
+      "shipping": "무료배송 · 무료반품 · 내일 도착",
+      "url": "https://link.coupang.com/a/jjuYS5AsuG",
+      "video": "https://youtube.com/shorts/-LJm-qrCg1U",
+      "addedAt": "2026-12-08"
     }
   ]
 }
