@@ -4,7 +4,7 @@
     "handle": "@AHHA_moment",
     "url": "https://www.youtube.com/@AHHA_moment"
   },
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-09",
   "note": "번호는 상품을 소개한 순서대로 붙는 고정 번호입니다. 새 상품은 마지막 번호 다음 번호로 추가하세요. (번호는 절대 바뀌지 않습니다)",
   "products": [
     {
@@ -356,6 +356,34 @@
       "url": "https://link.coupang.com/a/jjuYS5AsuG",
       "video": "https://youtube.com/shorts/-LJm-qrCg1U",
       "addedAt": "2026-12-08"
+    },
+    {
+      "no": 26,
+      "name": "쉐리엘 자석식 회전 무선 LED 자동 센서등 C타입 충전형, 화이트, 1개",
+      "category": "조명·센서등",
+      "pitch": "현관·복도 어두울 때, 붙이면 알아서 켜져요.",
+      "price": 14400,
+      "listPrice": 21900,
+      "reviews": 916,
+      "rating": 4.5,
+      "shipping": "무료배송 · 무료반품",
+      "url": "https://link.coupang.com/a/jk9E4CI9U4",
+      "video": "https://youtube.com/shorts/FLrn0BmK0NU",
+      "addedAt": "2026-12-09"
+    },
+    {
+      "no": 27,
+      "name": "한일의료기 탄소열선 고급 전기요 HL-D205(25), 북극곰, M (100 x 180cm)",
+      "category": "겨울 온열·침구",
+      "pitch": "이불 속 발끝 시릴 때, 깔고 켜면 금세 포근해져요.",
+      "price": 27900,
+      "listPrice": 39680,
+      "reviews": 72673,
+      "rating": 4.6,
+      "shipping": "무료배송",
+      "url": "https://link.coupang.com/a/jk9InqKPHE",
+      "video": "https://youtube.com/shorts/0X2iDmXtCB4",
+      "addedAt": "2026-12-09"
     }
   ]
 }
